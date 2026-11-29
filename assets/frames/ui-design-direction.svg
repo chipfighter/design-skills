@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 112" width="140" height="112"><defs><radialGradient id="bg" cx=".62" cy=".22" r="1"><stop offset="0" stop-color="#2b2621"/>
+<stop offset=".55" stop-color="#191613"/><stop offset="1" stop-color="#0e0d0c"/></radialGradient>
+<linearGradient id="fx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#37312b"/><stop offset="1" stop-color="#201c18"/></linearGradient>
+<radialGradient id="fh" cx=".28" cy=".2" r=".9"><stop offset="0" stop-color="#fff4e2" stop-opacity=".09"/><stop offset="1" stop-color="#fff4e2" stop-opacity="0"/></radialGradient>
+<radialGradient id="lk" cx="0" cy=".45" r="1.1"><stop offset="0" stop-color="#e8873a" stop-opacity=".34"/><stop offset=".65" stop-color="#e8873a" stop-opacity="0"/></radialGradient>
+<radialGradient id="lk2" cx="1" cy=".6" r="1.1"><stop offset="0" stop-color="#d9622f" stop-opacity=".26"/><stop offset=".6" stop-color="#d9622f" stop-opacity="0"/></radialGradient>
+<filter id="sh" x="-5%" y="-30%" width="110%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="7" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs><path d="M0 6a6 6 0 0 1 6-6h128a6 6 0 0 1 6 6v100a6 6 0 0 1-6 6H6a6 6 0 0 1-6-6zM6 5h10v8h-10zM6 99h10v8h-10zM28.5 5h10v8h-10zM28.5 99h10v8h-10zM51 5h10v8h-10zM51 99h10v8h-10zM73.5 5h10v8h-10zM73.5 99h10v8h-10zM96 5h10v8h-10zM96 99h10v8h-10zM118.5 5h10v8h-10zM118.5 99h10v8h-10z" fill="#0b0a09" fill-rule="evenodd"/><rect x="8" y="18" width="124" height="76" rx="3" fill="url(#fx)"/><rect x="8" y="18" width="124" height="76" rx="3" fill="url(#fh)"/><g transform="translate(43 29) scale(0.8438)" fill="none" stroke="#f1e9dc" stroke-width="3.437" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="54" height="46" rx="4"/><path d="M5 18h54"/>
+<circle cx="11" cy="13.5" r="1.4" fill="#f1e9dc" stroke="none"/><circle cx="16" cy="13.5" r="1.4" fill="#f1e9dc" stroke="none"/>
+<circle cx="21" cy="13.5" r="1.4" fill="#f1e9dc" stroke="none"/><path d="M12 28h17M12 34h11"/>
+<rect x="36" y="25" width="16" height="22" rx="2"/><path d="M12 42h16M12 47h10"/></g></svg>

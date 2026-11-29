@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>干净的测试页</title>
+<style>
+  :root { --bg: #fbfaf7; --fg: #1d1d1b; --muted: #5b5a55; --accent: #1f5f8b; --card: #ffffff; --line: #e3e1da; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #151514; --fg: #ecebe6; --muted: #a8a69f; --accent: #8cc4ea; --card: #1f1f1d; --line: #34332f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.7 "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--fg); }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+  nav a { color: var(--fg); text-decoration: none; margin-left: 20px; }
+  .logo { font-weight: 700; font-size: 18px; }
+  .hero { text-align: center; padding: 72px 0 56px; }
+  .hero h1 { font-size: clamp(32px, 5vw, 56px); line-height: 1.2; margin: 0 0 16px; }
+  .hero p { color: var(--muted); max-width: 36em; margin: 0 auto 28px; }
+  .btn { display: inline-flex; gap: 8px; align-items: center; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; }
+  .btn svg { width: 18px; height: 18px; fill: currentColor; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin: 24px 0 64px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .card h3 { margin: 0 0 8px; font-size: 19px; }
+  .card p { margin: 0; color: var(--muted); }
+  .banner { position: relative; height: 280px; border-radius: 16px; overflow: hidden; margin-bottom: 64px; background: linear-gradient(120deg, #2b4a5e, #6b8f71); }
+  .banner p { position: absolute; left: 32px; bottom: 24px; color: #fff; font-size: 24px; margin: 0; }
+  form { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 64px; }
+  input { font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--fg); }
+  input::placeholder { color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 24px 0 48px; color: var(--muted); font-size: 14px; }
+  .reveal { animation: up .4s ease-out both; }
+  @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+  <div class="container">
+    <nav><span class="logo">清单</span><div><a href="#a">功能</a><a href="#b">价格</a></div></nav>
+    <section class="hero reveal">
+      <h1>把每天要做的事排清楚</h1>
+      <p>早上花一分钟写下今天的三件事，晚上回来看看完成了几件。没有提醒轰炸，也没有积分徽章，只有一张安静的清单。</p>
+      <a class="btn" href="#start"><svg viewBox="0 0 24 24"><path d="M5 12h12l-5-5 1.4-1.4L21 13l-7.6 7.4L12 19l5-5H5z"/></svg>开始写今天的清单</a>
+    </section>
+    <div class="grid">
+      <div class="card"><h3>三件事</h3><p>一天只写三件最重要的事，写多了反而一件都做不完。</p></div>
+      <div class="card"><h3>晚上回看</h3><p>睡前花半分钟勾掉做完的，没做完的自动挪到明天。</p></div>
+      <div class="card"><h3>一周小结</h3><p>周日晚上给你一张小结：这周做完了几件，哪天最忙。</p></div>
+    </div>
+    <div class="banner"><p>压在深色渐变上的白字</p></div>
+    <form><input type="email" placeholder="你的邮箱"><a class="btn" href="#join">加入候补名单</a></form>
+    <footer>© 2026 清单 · 只是一个测试页面</footer>
+  </div>
+</body>
+</html>

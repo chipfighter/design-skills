@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>带毛病的测试页</title>
+<style>
+  body { margin: 0; font-family: "Microsoft YaHei", sans-serif; background: #fff; color: #222; }
+  .wrap { padding: 32px 40px; }
+  h1 { font-size: 40px; margin: 0 0 12px; }
+  .lead { color: #aaa; font-size: 16px; }                 /* 1 对比度不够 */
+  .tag { font-size: 10px; color: #333; }                  /* 2 小字 */
+  .tight { font-size: 16px; line-height: 1.15; max-width: 520px; }   /* 3 中文行高过紧 */
+  .ghost { opacity: 0; font-size: 20px; }                 /* 4 首屏停在透明 */
+  input { font-size: 14px; padding: 8px; }                /* 5 窄屏输入框小于 16px */
+  input::placeholder { color: #ccc; }                     /* 6 占位文字太淡 */
+  .shift { padding-left: 44px; }                          /* 7 和上面的 40px 差 4px */
+  .photo { margin: 24px 40px; height: 160px; background: linear-gradient(135deg, #ddd, #eee); }
+  .photo p { color: #ccc; padding: 20px; margin: 0; }      /* 8 文字在渐变上：应跳过 */
+  .gradtext { font-size: 28px; background: linear-gradient(90deg, #f0f, #0ff); -webkit-background-clip: text; background-clip: text; color: transparent; }  /* 9 渐变字：应跳过 */
+  .spacer { height: 1400px; }
+  .later { opacity: 0; padding: 40px; }                   /* 10 首屏以下透明：只记个数 */
+  dialog { width: 320px; }
+  dialog .body { height: 1200px; background: #f6f6f6; }   /* 11 弹窗按钮被挤到视口外 */
+  @media (prefers-color-scheme: dark) {
+    body { background: #111; color: #eee; }
+    .lead { color: #555; }
+    .tag { color: #ddd; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>测试页面标题</h1>
+    <p class="lead">这段副标题的颜色太浅，对比度不够。</p>
+    <p><span class="tag">小标签文字</span></p>
+    <p class="tight">这是一段很长的中文正文，用来检查行高。行高只有一点一五倍字号的时候，上下两行的字会挤在一起，读起来很累，眼睛不容易找到下一行的开头。正常的中文正文行高一般要在一点五倍以上。</p>
+    <p class="ghost">这行字的出场动画没有触发</p>
+    <input id="email" type="email" placeholder="输入邮箱地址">
+    <button id="open" type="button">打开弹窗</button>
+  </div>
+  <div class="shift"><h2>这一节的标题没和上面对齐</h2></div>
+  <div style="margin:16px 46px;border:1px solid #ddd;padding:16px">这张卡片的左边框比标题偏了 2px</div>
+  <div class="photo"><p>压在渐变上的浅色字</p></div>
+  <div class="wrap"><p class="gradtext">渐变色的大标题</p></div>
+  <div class="spacer"></div>
+  <div class="later">滚动出场的内容，还没触发</div>
+  <dialog id="dlg">
+    <form method="dialog">
+      <label>名字 <input name="n"></label>
+      <div class="body">很长的说明</div>
+      <button type="submit">提交</button>
+    </form>
+  </dialog>
+  <script>document.getElementById('open').onclick = () => document.getElementById('dlg').show();</script>
+</body>
+</html>
