@@ -78,7 +78,7 @@
 - `01` [aigc-skills](https://github.com/chipfighter/aigc-skills) — 把 AI 生图生视频，变成可以导演的事 · 9 个技能
 - `02` [video-skills](https://github.com/chipfighter/video-skills) — 用代码做有风格的短视频 · 2 个技能
 - `03` **design-skills**（这里）— 界面和标志，先定方向再动手 · 2 个技能
-- `04` [workflow-skills](https://github.com/chipfighter/workflow-skills) — 让下一个 AI 会话接得住 · 2 个技能
+- `04` [coding-skills](https://github.com/chipfighter/coding-skills) — 让编程 agent 守住工程的基本功 · 6 个技能
 
 ## 许可 · License
 
